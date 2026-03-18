@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Random Name Picker</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+  <h1>🎯 Pick a Winner</h1>
+
+  <input type="text" id="nameInput" placeholder="Enter name">
+  <button onclick="addName()">Add</button>
+
+  <ul id="nameList"></ul>
+
+  <button id="pickBtn" onclick="pickName()">Pick Winner</button>
+  <button onclick="clearAll()">Clear All</button>
+
+  <p>Made by Chaithanya 🚀</p>
+</div>
+
+<!-- Winner Section -->
+<div class="winner-box">
+  <h2>🏆 Winner</h2>
+  <p id="result">No winner yet</p>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
