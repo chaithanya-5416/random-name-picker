@@ -1,0 +1,108 @@
+/* 🌈 Background */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* 🧊 Glass Card */
+.container {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+  padding: 30px;
+  border-radius: 15px;
+  width: 350px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+  animation: fadeIn 0.8s ease;
+}
+
+/* 🏷️ Title */
+h1 {
+  margin-bottom: 20px;
+}
+
+/* ✏️ Input */
+input {
+  width: 70%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  margin-bottom: 10px;
+}
+
+/* 🔘 Buttons */
+button {
+  padding: 10px 15px;
+  margin: 5px;
+  border: none;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #333;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 5px 15px rgba(255,255,255,0.4);
+}
+
+/* 📋 Name List */
+li {
+  list-style: none;
+  background: rgba(255,255,255,0.2);
+  margin: 6px 0;
+  padding: 8px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  transition: 0.3s;
+}
+
+li:hover {
+  background: rgba(255,255,255,0.35);
+  transform: scale(1.02);
+}
+
+/* 🏆 Winner Box */
+.winner-box {
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(10px);
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+  color: white;
+}
+
+/* Winner Text */
+.winner-box p {
+  font-size: 24px;
+  font-weight: bold;
+  color: #ffeb3b;
+}
+
+/* ✨ Winner Glow */
+#winner {
+  text-shadow: 0 0 10px #fff, 0 0 20px #ffcc00;
+}
+
+/* 🎉 Background effect */
+body.winner-bg {
+  background: linear-gradient(135deg, #ffecd2, #fcb69f);
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px);}
+  to { opacity: 1; transform: translateY(0);}
+}
